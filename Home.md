@@ -1,7 +1,7 @@
 
 ## 1、执行命令，将库导进来
 
-pod 'YHHeFeiSDK' '1.0.0
+pod  'YHHeFeiSDK'  '1.0.0'
 ***
 
 ## 2、如何调用代码
@@ -10,11 +10,11 @@ pod 'YHHeFeiSDK' '1.0.0
 
 NSMutableDictionary *dic = [[NSMutableDictionary alloc] init];`
 
-[dic setValue:@"" forKey:@"name"];`
+[dic setValue:@"" forKey:@"name"];//姓名
 
-[dic setValue:@"" forKey:@"phone"];`
+[dic setValue:@"" forKey:@"phone"];//手机号
 
-[dic setValue:@"" forKey:@"idNo"];`
+[dic setValue:@"" forKey:@"idNo"];//身份证号
 
 [YHHFRouter loginWithData:dic];`
 
