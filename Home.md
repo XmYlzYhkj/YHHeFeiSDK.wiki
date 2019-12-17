@@ -1,7 +1,8 @@
 
 ## 1、执行命令，将库导进来
 
-pod 'YHHeFeiSDK'
+pod 'YHHeFeiSDK' '1.0.0
+***
 
 ## 2、如何调用代码
 
@@ -17,8 +18,8 @@ NSMutableDictionary *dic = [[NSMutableDictionary alloc] init];`
 
 [YHHFRouter loginWithData:dic];`
 
-`## 3、注意地方`
+## 3、注意地方
 
-3.1 build Phases --> link binary with libraries --> 添加libc++abi.tbd、libsqlite3.tbd、libz.tbd
+**3.1 build Phases --> link binary with libraries --> 添加libc++abi.tbd、libsqlite3.tbd、libz.tbd**
 
-3.2 build settings --> Allow Non-modular Includes In Framework Modules -->设置为 Yes
+**3.2 build settings --> Allow Non-modular Includes In Framework Modules -->设置为 Yes**
