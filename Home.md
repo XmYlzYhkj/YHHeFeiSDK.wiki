@@ -20,6 +20,6 @@ NSMutableDictionary *dic = [[NSMutableDictionary alloc] init];`
 
 ## 3、注意地方
 
-**3.1 build Phases --> link binary with libraries --> 添加libc++abi.tbd、libsqlite3.tbd、libz.tbd**
+**_3.1 build Phases --> link binary with libraries --> 添加libc++abi.tbd、libsqlite3.tbd、libz.tbd、'SystemConfiguration', 'CoreMotion','CFNetwork', 'CoreTelephony', 'QuartzCore', 'CoreText', 'CoreGraphics', 'UIKit', 'Foundation', 'WebKit' ,'JavaScriptCore'_**
 
-**3.2 build settings --> Allow Non-modular Includes In Framework Modules -->设置为 Yes**
+**_3.2 build settings --> Allow Non-modular Includes In Framework Modules -->设置为 Yes_**
