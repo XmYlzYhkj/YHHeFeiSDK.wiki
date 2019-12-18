@@ -6,6 +6,7 @@ pod 'YHHeFeiSDK'  , '1.0.0'
 
 ## 2、如何调用代码
 
+#### 2.1、调用
 #import <YHHeFeiSDK/YHHeFeiSDK.h>`
 
 NSMutableDictionary *dic = [[NSMutableDictionary alloc] init];`
@@ -17,6 +18,9 @@ NSMutableDictionary *dic = [[NSMutableDictionary alloc] init];`
 [dic setValue:@"" forKey:@"idNo"];//身份证号
 
 [YHHFRouter loginWithData:dic];`
+
+#### 2.2、其他设置
+
 
 ## 3、注意地方
 
