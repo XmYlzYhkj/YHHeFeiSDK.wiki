@@ -5,6 +5,9 @@
 1.1 pod repo update master
 
 1.2 pod 'YHHeFeiSDK'  , '1.1.0'
+
+1.3 pod install 或者 pod update YHHeFeiSDK
+
 ***
 
 ## 2、如何调用代码
