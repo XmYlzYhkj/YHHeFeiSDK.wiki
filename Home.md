@@ -1,6 +1,7 @@
 
 ## 1、执行命令，将库导进来
-更新本地master缓存，
+更新本地master缓存
+
 1.1 pod repo update master
 
 1.2 pod 'YHHeFeiSDK'  , '1.1.0'
